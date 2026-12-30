@@ -1,0 +1,13 @@
+{
+  "_note": "MCP servers for Nova Studio. Antigravity is a stub server (disabled by default).",
+  "servers": [
+    {
+      "name": "antigravity",
+      "command": "python3",
+      "args": ["extensions/mcp/antigravity-server.py"],
+      "env": {},
+      "enabled": false,
+      "_note": "Antigravity MCP server stub; disabled because the connector itself is unavailable."
+    }
+  ]
+}
